@@ -8,17 +8,20 @@
   <title>Undangan Khitanan — Muhammad Reval Maulana</title>
   <link rel="preload" as="image" href="assets/reval-maulana.webp" fetchpriority="high">
   <style>
-    :root{--paper:#f3eee7;--paper2:#e9e0d5;--ink:#24344a;--muted:#69717a;--gold:#b79a6a;--gold2:#d7c5a4;--white:#fffdf9;--shadow:0 22px 70px rgba(48,43,35,.12)}
+    :root{--paper:#eef3f8;--paper2:#dce7f1;--ink:#183653;--muted:#627487;--gold:#b99a62;--gold2:#d8c59e;--white:#fbfdff;--shadow:0 22px 70px rgba(24,54,83,.13)}
     *{box-sizing:border-box}
     html{scroll-behavior:smooth;background:var(--paper)}
     body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;-webkit-font-smoothing:antialiased}
     button,a{-webkit-tap-highlight-color:transparent}
-    .screen{position:relative;min-height:100svh;overflow:hidden;background:radial-gradient(ellipse at 18% 18%,rgba(215,197,164,.24),transparent 34%),radial-gradient(ellipse at 88% 82%,rgba(160,174,190,.18),transparent 32%),linear-gradient(145deg,#fffdf9 0%,var(--paper) 58%,#e8dfd4 100%);isolation:isolate}
-    /* Decorative ambient layers are static gradients: no blur filters or continuous GPU animation. */
-    .ambient{display:none}
-    .screen:before,.screen:after{content:"";position:absolute;pointer-events:none;width:180px;height:180px;border:1px solid rgba(183,154,106,.25);border-radius:50%}
+    .screen{position:relative;min-height:100svh;overflow:hidden;background:radial-gradient(ellipse at 12% 15%,rgba(185,154,98,.18),transparent 34%),radial-gradient(ellipse at 88% 78%,rgba(112,151,187,.20),transparent 36%),linear-gradient(145deg,#fbfdff 0%,var(--paper) 56%,#dce7f1 100%);isolation:isolate}
+    /* Ornamen bergerak sangat pelan; hanya opacity/transform agar tetap ringan. */
+    .ambient{position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+    .ambient:before,.ambient:after{content:"✧   ✦   ✧";position:absolute;color:rgba(185,154,98,.36);font-size:18px;letter-spacing:22px;white-space:nowrap;animation:drift 22s ease-in-out infinite alternate}
+    .ambient:before{top:13%;left:-24px}.ambient:after{bottom:14%;right:-28px;animation-delay:-11s}
+    @keyframes drift{from{transform:translate3d(0,-7px,0);opacity:.45}to{transform:translate3d(0,12px,0);opacity:.9}}
+    .screen:before,.screen:after{content:"";position:absolute;pointer-events:none;width:210px;height:210px;border:1px solid rgba(185,154,98,.28);border-radius:50%;box-shadow:inset 0 0 0 8px rgba(185,154,98,.035),inset 0 0 0 10px rgba(185,154,98,.12)}
     .screen:before{top:-115px;left:-105px}.screen:after{right:-125px;bottom:-125px}
-    .ornament{position:absolute;inset:18px;border:1px solid rgba(183,154,106,.36);pointer-events:none;z-index:1}
+    .ornament{position:absolute;inset:17px;border:1px solid rgba(185,154,98,.42);pointer-events:none;z-index:1}.ornament:after{content:"❧";position:absolute;top:12px;left:12px;color:rgba(185,154,98,.48);font-size:34px;transform:rotate(-35deg)}
     .ornament:before,.ornament:after{content:"✦";position:absolute;color:var(--gold);font-size:13px;background:var(--paper);padding:3px 7px}
     .ornament:before{top:-10px;left:50%;transform:translateX(-50%)}.ornament:after{bottom:-10px;left:50%;transform:translateX(-50%)}
     .cover{position:relative;z-index:3;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:48px 28px 42px;transition:transform .72s cubic-bezier(.2,.7,.2,1),opacity .55s ease;transform-origin:top center}
@@ -26,39 +29,39 @@
     .bismillah{font-size:clamp(19px,5vw,25px);letter-spacing:.02em;color:#8f754d;margin:0 0 15px;animation:rise .9s both}
     .intro{font-family:Arial,sans-serif;font-size:11px;line-height:1.8;letter-spacing:.19em;text-transform:uppercase;color:var(--muted);margin:0 0 12px;animation:rise .9s .12s both}
     .photo-wrap{width:min(78vw,320px);height:min(46svh,410px);min-height:220px;position:relative;margin:5px auto 19px;padding:8px;background:linear-gradient(145deg,#fffefa,#e8dfd3);border:1px solid rgba(183,154,106,.78);box-shadow:0 9px 24px rgba(48,43,35,.10);animation:photoIn .65s .08s both}
-    .photo-wrap:before{content:"";position:absolute;inset:3px;border:1px solid rgba(183,154,106,.38);pointer-events:none;z-index:2}
+    .photo-wrap:before{content:"";position:absolute;inset:3px;border:1px solid rgba(185,154,98,.48);pointer-events:none;z-index:2}.photo-wrap{border-radius:2px;box-shadow:0 14px 34px rgba(24,54,83,.13),0 0 0 5px rgba(255,255,255,.35)}
     .photo-wrap:after{content:"✦";position:absolute;left:50%;bottom:-8px;transform:translateX(-50%);padding:0 8px;background:var(--paper);color:var(--gold);font-size:12px;line-height:16px;pointer-events:none}
     .photo{width:100%;height:100%;display:block;object-fit:cover;object-position:center 54%;border:0;border-radius:1px}
     .eyebrow{font-family:Arial,sans-serif;font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:#9b8056;margin:0 0 7px;animation:rise .8s .28s both}
-    h1{font-size:clamp(28px,7.5vw,39px);font-weight:400;line-height:1.08;margin:0 0 8px;color:#26374c;animation:rise .8s .36s both}
+    h1{font-size:clamp(28px,7.5vw,39px);font-weight:400;line-height:1.08;margin:0 0 8px;color:#183653;animation:rise .8s .36s both}
     .subtitle{font-family:Arial,sans-serif;font-size:12px;letter-spacing:.13em;color:var(--muted);margin:0 0 24px;animation:rise .8s .44s both}
-    .open-btn,.map-btn{border:0;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:12px;background:var(--ink);color:#fffdf9;padding:15px 25px;min-height:50px;font-family:Arial,sans-serif;font-size:10px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;box-shadow:0 9px 24px rgba(36,52,74,.17);transition:transform .25s ease,box-shadow .25s ease,background .25s ease;animation:rise .8s .52s both}
+    .open-btn,.map-btn{border:0;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:12px;background:linear-gradient(135deg,#183653,#315b7d);color:#fffdf9;padding:15px 25px;min-height:50px;font-family:Arial,sans-serif;font-size:10px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;box-shadow:0 9px 24px rgba(36,52,74,.17);transition:transform .25s ease,box-shadow .25s ease,background .25s ease;animation:rise .8s .52s both}
     .open-btn:active,.map-btn:active{transform:scale(.97)}.open-btn:hover,.map-btn:hover{background:#344a65;box-shadow:0 13px 28px rgba(36,52,74,.22)}
     .arrow{font-size:17px;line-height:0;color:var(--gold2)}
     .cover.opened{transform:translateY(-102%);opacity:0;pointer-events:none}
-    .invitation{position:absolute;inset:0;z-index:2;min-height:100svh;overflow-y:auto;opacity:0;visibility:hidden;transform:translateY(24px);transition:opacity .75s .2s ease,transform .85s .2s cubic-bezier(.2,.7,.2,1),visibility 0s 1s}
-    .invitation.visible{opacity:1;visibility:visible;transform:translateY(0);transition-delay:.2s, .2s, 0s}
-    .invite-content{width:min(100%,620px);margin:0 auto;padding:58px 30px 54px;text-align:center;position:relative}
+    .invitation{position:absolute;inset:0;z-index:2;min-height:100svh;overflow-y:auto;opacity:0;visibility:hidden;transform:translateY(24px);transition:opacity 1.05s .25s ease,transform 1.25s .25s cubic-bezier(.2,.7,.2,1),visibility 0s 1s}
+    .invitation.visible{opacity:1;visibility:visible;transform:translateY(0);transition-delay:.25s, .25s, 0s}
+    .invite-content{width:min(100%,620px);margin:0 auto;padding:66px 30px 64px;text-align:center;position:relative}
     .small-bismillah{font-size:21px;color:#987d52;margin:0 0 18px}
     .rule{width:56px;height:1px;background:var(--gold);margin:18px auto 22px;position:relative}.rule:after{content:"✦";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--paper);padding:0 8px;color:var(--gold);font-size:11px}
     .section-kicker{font-family:Arial,sans-serif;text-transform:uppercase;letter-spacing:.22em;font-size:10px;color:#9b8056;margin:0 0 13px}
-    .copy{font-size:15px;line-height:1.9;color:#4d5660;margin:0 auto;max-width:490px}
-    .name{font-size:clamp(29px,7vw,40px);line-height:1.15;font-weight:400;color:#26374c;margin:20px 0 10px}
+    .copy{font-size:15px;line-height:2;color:#43566a;margin:0 auto;max-width:490px}
+    .name{font-size:clamp(29px,7vw,40px);line-height:1.15;font-weight:400;color:#183653;margin:20px 0 10px}
     .parents{font-family:Arial,sans-serif;font-size:12px;line-height:1.8;color:var(--muted);margin:0}
     .event{margin:27px auto 0;padding:23px 18px 25px;max-width:440px;border-top:1px solid var(--gold2);border-bottom:1px solid var(--gold2);position:relative}
     .event:before,.event:after{content:"✧";position:absolute;top:-9px;color:var(--gold);background:var(--paper);padding:0 9px;font-size:15px}.event:before{left:14px}.event:after{right:14px}
-    .event h2{font-size:22px;font-weight:400;margin:0 0 15px;color:#26374c}
+    .event h2{font-size:22px;font-weight:400;margin:0 0 15px;color:#183653}
     .event-line{font-family:Arial,sans-serif;font-size:13px;line-height:1.9;color:#4e5863;margin:4px 0}
     .count-label{font-family:Arial,sans-serif;text-transform:uppercase;letter-spacing:.19em;font-size:9px;color:#9b8056;margin:28px 0 13px}
     .countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:390px;margin:0 auto}
     .count-box{padding:12px 4px 10px;background:rgba(255,253,249,.68);border:1px solid rgba(183,154,106,.3)}
-    .count-number{display:block;font-size:clamp(23px,6vw,30px);color:#26374c;font-variant-numeric:tabular-nums}
+    .count-number{display:block;font-size:clamp(23px,6vw,30px);color:#183653;font-variant-numeric:tabular-nums}
     .count-unit{display:block;font:9px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:4px}
     .map-wrap{margin:24px 0 0}.map-btn{animation:none;padding:14px 22px}
     .prayer{max-width:485px;margin:32px auto 0;font-size:14px;line-height:1.9;color:#59616a;font-style:italic}
     .closing{font-family:Arial,sans-serif;font-size:11px;line-height:1.9;color:var(--muted);margin:25px 0 0}
-    .closing strong{display:block;color:#34445a;font-family:Georgia,serif;font-size:15px;font-weight:400;margin-top:8px}
-    .reveal{opacity:0;transform:translateY(6px);transition:opacity .3s ease,transform .3s ease;will-change:opacity,transform}
+    .closing strong{display:block;color:#234866;font-family:Georgia,serif;font-size:15px;font-weight:400;margin-top:8px}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .85s ease,transform 1s cubic-bezier(.2,.7,.2,1);will-change:opacity,transform}
     .reveal.is-visible{opacity:1;transform:translateY(0);will-change:auto}
     .event .section-kicker,.event h2,.event .event-line{display:block}
     @keyframes rise{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
@@ -71,11 +74,12 @@
 </head>
 <body>
   <main class="screen" id="home">
+    <div class="ambient" aria-hidden="true"></div>
     <div class="ornament" aria-hidden="true"></div>
     <section class="cover" id="cover" aria-label="Sampul undangan">
       <div class="cover-inner">
         <p class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
-        <p class="intro">Dengan memohon rahmat serta ridho Allah SWT</p>
+        <p class="intro">Dengan penuh rasa syukur ke hadirat Allah SWT,<br>kami mengundang Bapak/Ibu dan Saudara/i</p>
         <div class="photo-wrap"><img class="photo" src="assets/reval-maulana.webp" alt="Foto Muhammad Reval Maulana" width="900" height="1212"></div>
         <p class="eyebrow">Tasyakuran Khitanan</p>
         <h1>Muhammad Reval Maulana</h1>
@@ -89,7 +93,7 @@
         <p class="small-bismillah reveal">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
         <p class="section-kicker reveal">Undangan Tasyakuran Khitanan</p>
         <div class="rule reveal"></div>
-        <p class="copy reveal">Dengan memohon rahmat serta ridho Allah SWT, kami bermaksud menyelenggarakan Tasyakuran Khitanan putra kami yang Insya Allah akan kami laksanakan pada:</p>
+        <p class="copy reveal">Puji syukur kami panjatkan ke hadirat Allah SWT atas segala limpahan rahmat dan karunia-Nya. Dengan memohon ridho serta keberkahan-Nya, kami bermaksud mengundang Bapak/Ibu, keluarga, sahabat, dan kerabat untuk hadir dalam acara tasyakuran khitanan putra kami. Besar harapan kami agar kehadiran serta doa yang diberikan menjadi kebahagiaan dan penguat langkah bagi putra kami dalam menjalani proses tumbuh kembangnya. Insya Allah acara akan diselenggarakan pada:</p>
         <h1 class="name reveal">Muhammad Reval Maulana</h1>
         <p class="parents reveal">Putra Pertama dari<br><strong>Bapak Noval Maulana &amp; Ibu Reyna Dewi</strong></p>
         <div class="event reveal">
@@ -108,9 +112,9 @@
           <div class="count-box"><span class="count-number" id="seconds">--</span><span class="count-unit">Detik</span></div>
         </div>
         <div class="map-wrap reveal"><a class="map-btn" href="https://share.google/2YxfaNVEuOLby7lIo" target="_blank" rel="noopener noreferrer">Lihat Lokasi <span class="arrow" aria-hidden="true">↗</span></a></div>
-        <p class="prayer reveal">Ya Allah, muliakanlah anak kami, panjangkanlah umurnya, terangilah hatinya, teguhkanlah imannya, lapangkanlah rezekinya, dekatkanlah pada kebaikan dan jauhkanlah dari keburukan. Semoga setelah berkhitan, putra kami menjadi anak yang sholeh, berbakti kepada orang tua, agama, bangsa dan negara. Aamiin ya robbal alamin.</p>
+        <p class="prayer reveal">Ya Allah, jadikanlah putra kami anak yang sholeh, sehat jasmani dan rohani, terang hatinya, kuat imannya, serta luas ilmu dan manfaatnya. Bimbinglah setiap langkahnya agar senantiasa berada dalam lindungan dan kasih sayang-Mu. Tumbuhkanlah ia menjadi pribadi yang berakhlak mulia, berbakti kepada kedua orang tua, serta membawa kebaikan bagi keluarga, agama, dan sesama. Aamiin ya Rabbal ‘alamin.</p>
         <div class="rule reveal"></div>
-        <p class="closing reveal">Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.<br>Atas kehadiran dan doanya, kami ucapkan terima kasih.
+        <p class="closing reveal">Merupakan suatu kehormatan dan kebahagiaan yang tak ternilai bagi kami apabila Bapak/Ibu/Saudara/i berkenan meluangkan waktu untuk hadir, berbagi kebahagiaan, serta memberikan doa restu kepada putra kami. Semoga setiap doa dan kebaikan yang diberikan menjadi amal yang membawa keberkahan bagi kita semua.<br>Atas perhatian, kehadiran, dan doa tulus yang diberikan, kami sekeluarga mengucapkan terima kasih.
           <strong>Hormat kami,<br>Bapak Noval Maulana &amp; Ibu Reyna Dewi</strong>
         </p>
       </div>
@@ -126,7 +130,7 @@
       function observeText(){
         const items = Array.from(invitation.querySelectorAll('.reveal'));
         items.forEach((item, index) => {
-          item.style.transitionDelay = `${(index % 5) * 65}ms`;
+          item.style.transitionDelay = `${Math.min(index, 12) * 150}ms`;
         });
         if (!('IntersectionObserver' in window)) {
           items.forEach(item => item.classList.add('is-visible'));
