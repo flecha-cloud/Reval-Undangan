@@ -2,255 +2,149 @@
 <html lang="id">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#a9d1d8">
-  <meta name="description" content="Undangan Tasyakuran Khitan Muhammad Reval Maulana">
-  <title>Tasyakuran Khitan — Muhammad Reval Maulana</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#071b3c">
+  <meta name="description" content="Undangan Khitanan Muhammad Reval Maulana, 27 Desember 2026.">
+  <title>Khitanan Muhammad Reval Maulana</title>
   <style>
-    :root{
-      --blue:#a9d1d8;--blue-deep:#4c9caf;--blue-pale:#dceef0;
-      --navy:#203d5a;--cream:#fffdf4;--gold:#f5d16e;--ink:#29465d;
-      --line:#4a94aa;--white:#fff;
-    }
+    :root{--navy:#071b3c;--blue:#0c2b59;--blue2:#174477;--silver:#dce8f7;--muted:#afc4df;--gold:#d8c69c}
     *{box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{margin:0;background:#e9f3f3;color:var(--ink);font-family:Georgia,"Times New Roman",serif}
-    button,a{font:inherit}
-    button:focus-visible,a:focus-visible{outline:3px solid #d99e35;outline-offset:4px}
-    .site{width:min(100%,560px);margin:0 auto;background:var(--blue);min-height:100vh;overflow:hidden;box-shadow:0 0 38px #17364b18}
-    .intro{
-      min-height:100svh;position:relative;isolation:isolate;overflow:hidden;text-align:center;
-      padding:18px 22px 40px;background:var(--cream);
-    }
-    .pattern{position:absolute;z-index:-2;inset:0 0 auto;height:195px;opacity:.95;
-      background-color:#c9e5e9;
-      background-image:
-        radial-gradient(circle at 50% 50%,transparent 0 17px,#4d9bb0 18px 20px,transparent 21px),
-        repeating-conic-gradient(from 0deg at 50% 50%,transparent 0deg 38deg,#4d9bb0 39deg 42deg,transparent 43deg 60deg);
-      background-size:76px 76px;
-    }
-    .arch{position:absolute;z-index:-1;top:65px;left:-9%;width:118%;height:490px;
-      border:15px solid var(--blue-deep);border-bottom:0;border-radius:48% 48% 0 0/28% 28% 0 0;
-      background:var(--cream)}
-    .glow{position:absolute;z-index:-1;width:230px;height:230px;border-radius:50%;background:#dcebed;filter:blur(1px);opacity:.8;top:250px;left:50%;transform:translateX(-50%)}
-    .intro-content{position:relative;z-index:1}
-    .bismillah{font-size:19px;font-style:italic;font-weight:bold;margin:22px 0 22px;color:var(--navy);animation:fadeUp .9s both}
-    .intro-copy{max-width:430px;margin:0 auto;color:#344d60;font-size:16px;line-height:1.65;animation:fadeUp .9s .15s both}
-    .script{font-family:"Brush Script MT","Segoe Script",cursive;font-size:clamp(37px,9vw,53px);font-style:italic;color:#8d7654;margin:17px 0 0;animation:fadeUp .9s .25s both}
-    .child-name{font-family:"Trebuchet MS",Arial,sans-serif;font-weight:900;letter-spacing:-1.5px;font-size:clamp(34px,9vw,48px);line-height:1.08;color:var(--navy);margin:6px auto 12px;max-width:440px;animation:fadeUp .9s .35s both}
-    .parent-line{font-size:16px;line-height:1.5;margin:0 auto 12px;animation:fadeUp .9s .45s both}
-    .dua{font-size:15px;line-height:1.65;max-width:430px;margin:0 auto 14px;animation:fadeUp .9s .55s both}
-    .lantern-row{display:flex;justify-content:space-between;align-items:flex-start;max-width:410px;margin:0 auto -8px;pointer-events:none}
-    .lantern{width:65px;height:115px;filter:drop-shadow(0 5px 4px #183b4b22);transform-origin:50% 0;animation:sway 3.8s ease-in-out infinite}
-    .lantern:nth-child(2){animation-delay:-1.7s}
-    .boy{width:min(230px,62vw);height:258px;margin:-1px auto -2px;animation:softPop 1s .35s both}
-    .boy svg{width:100%;height:100%;overflow:visible}
-    .open-prompt{font-family:Arial,sans-serif;font-size:13px;color:#496678;margin:10px 0 12px;animation:fadeUp .8s .75s both}
-    .open-btn,.map-btn,.address-btn,.music-btn{
-      border:0;border-radius:999px;padding:14px 24px;background:var(--navy);color:white;font-family:Arial,sans-serif;
-      font-weight:800;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:9px;
-      cursor:pointer;box-shadow:0 5px 0 #142d45;transition:transform .2s,box-shadow .2s,filter .2s;
-    }
-    .open-btn{background:#2c6680;min-width:210px;animation:fadeUp .8s .85s both,pulse 2.6s 2s infinite}
-    .open-btn:hover,.map-btn:hover,.address-btn:hover,.music-btn:hover{transform:translateY(-3px);box-shadow:0 8px 0 #142d45;filter:brightness(1.05)}
-    .open-btn:disabled{opacity:.7;cursor:wait;animation:none}
-    .envelope-icon{font-size:20px}
-    .floating-star{position:absolute;color:#fff8c9;text-shadow:0 0 10px #e6bf52;animation:twinkle 3s ease-in-out infinite;pointer-events:none}
-    .star-a{top:31%;left:8%;font-size:17px}.star-b{top:43%;right:9%;font-size:13px;animation-delay:-1s}
-    .star-c{top:68%;left:13%;font-size:12px;animation-delay:-2s}.star-d{top:72%;right:12%;font-size:18px;animation-delay:-.6s}
-    .edge-flower{position:absolute;bottom:0;width:125px;height:230px;opacity:.88;pointer-events:none}
-    .edge-flower.left{left:-23px}.edge-flower.right{right:-23px;transform:scaleX(-1)}
-    .event-section{display:none;position:relative;padding:38px 22px 35px;text-align:center;background:var(--blue);overflow:hidden}
-    .event-section.open{display:block;animation:letterReveal 1.1s cubic-bezier(.2,.75,.25,1) both}
-    .paper{position:relative;background:var(--cream);border:8px double #4a91a5;border-radius:28px;padding:28px 20px 30px;box-shadow:0 12px 28px #23465b20}
-    .paper:before,.paper:after{content:"✦";position:absolute;color:#c39a50;font-size:24px;top:9px}
-    .paper:before{left:13px}.paper:after{right:13px}
-    .section-script{font-family:"Brush Script MT","Segoe Script",cursive;font-size:38px;color:#92794f;margin:0 0 12px}
-    .event-intro{font-size:16px;line-height:1.65;margin:0 auto 18px;max-width:430px}
-    .gold-rule{height:1px;background:linear-gradient(90deg,transparent,#b18c4d,transparent);margin:20px 0}
-    .section-label{font-family:Arial,sans-serif;font-weight:900;letter-spacing:2px;color:#96713c;font-size:17px;margin:8px 0}
-    .event-date{font-family:Arial,sans-serif;font-size:24px;font-weight:900;color:var(--navy);margin:8px 0}
-    .event-time{font-family:Arial,sans-serif;font-size:18px;font-weight:bold;margin:0 0 20px}
-    .venue{font-size:20px;font-weight:bold;color:var(--navy);line-height:1.45;margin:8px auto 18px}
-    .location-note{font-size:14px;line-height:1.6;margin:0 auto 18px;max-width:400px}
-    .button-row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
-    .address-btn{background:#f0ca62;color:var(--navy);box-shadow:0 5px 0 #c49e47}
-    .map-btn{background:#2c6680}
-    .address-detail{display:none;margin:16px auto 0;padding:13px 15px;background:#e4f0ed;border-radius:14px;font-size:15px;line-height:1.6;max-width:410px}
-    .address-detail.show{display:block;animation:fadeUp .4s both}
-    .closing{font-size:15px;line-height:1.7;margin:20px auto 0;max-width:420px}
-    .family{font-weight:bold;font-size:18px;color:var(--navy);margin:16px 0 0}
-    .footer{text-align:center;padding:25px 18px 36px;background:#9fcbd3;color:#24445c;font-size:14px;line-height:1.6}
-    .music-control{position:fixed;z-index:20;right:max(14px,calc((100vw - 560px)/2 + 14px));bottom:16px;display:none}
-    .music-control.visible{display:block}
-    .music-btn{width:48px;height:48px;padding:0;border-radius:50%;font-size:19px;background:#244e69}
-    .reveal{opacity:0;transform:translateY(22px);transition:opacity .75s ease,transform .75s ease}
-    .reveal.visible{opacity:1;transform:none}
-    .reveal.delay-1{transition-delay:.12s}.reveal.delay-2{transition-delay:.24s}
-    @keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
-    @keyframes softPop{0%{opacity:0;transform:scale(.82)}75%{transform:scale(1.04)}100%{opacity:1;transform:scale(1)}}
-    @keyframes sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
-    @keyframes twinkle{0%,100%{opacity:.25;transform:scale(.75)}50%{opacity:1;transform:scale(1.2)}}
-    @keyframes pulse{0%,100%{box-shadow:0 5px 0 #142d45,0 0 0 0 #6eb6c455}50%{box-shadow:0 5px 0 #142d45,0 0 0 9px #6eb6c400}}
-    @keyframes letterReveal{0%{opacity:0;clip-path:inset(0 0 100% 0);transform:translateY(-22px) scale(.97)}55%{opacity:1;clip-path:inset(0 0 0 0);transform:translateY(0) scale(1.01)}100%{opacity:1;clip-path:inset(0 0 0 0);transform:translateY(0) scale(1)}}
-    @media(max-width:380px){.intro{padding-left:16px;padding-right:16px}.bismillah{font-size:17px}.intro-copy{font-size:14px}.dua{font-size:14px}.boy{height:225px}.paper{padding:25px 14px}.event-date{font-size:21px}.button-row a,.button-row button{width:100%}}
-    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+    html{min-height:100%;background:var(--navy);scroll-behavior:smooth}
+    body{margin:0;min-height:100svh;color:#f5f8ff;font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 20%,#174477 0%,#0c2b59 38%,#071b3c 78%);overflow-x:hidden}
+    button,a{-webkit-tap-highlight-color:transparent}
+    .screen{position:relative;min-height:100svh;isolation:isolate;overflow:hidden}
+    .screen:before,.screen:after{content:"";position:absolute;inset:14px;border:1px solid rgba(220,232,247,.16);border-radius:22px;pointer-events:none;z-index:-1}
+    .screen:after{inset:21px;border-color:rgba(220,232,247,.07);border-radius:17px}
+    .ornament{position:absolute;width:210px;height:210px;border:1px solid rgba(220,232,247,.10);border-radius:50%;pointer-events:none}
+    .ornament:before,.ornament:after{content:"";position:absolute;inset:17px;border:1px solid rgba(220,232,247,.08);border-radius:50%}
+    .ornament:after{inset:35px}
+    .ornament.one{top:-125px;left:-105px}.ornament.two{right:-125px;bottom:-130px;width:270px;height:270px}
+    .sparkle{position:absolute;color:rgba(230,239,251,.55);font-size:13px;animation:twinkle 3.8s ease-in-out infinite}
+    .s1{top:17%;left:15%}.s2{top:25%;right:17%;animation-delay:1s}.s3{bottom:18%;left:22%;animation-delay:2s}.s4{bottom:25%;right:14%;animation-delay:.6s}
+    @keyframes twinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:.9;transform:scale(1.2)}}
+    .cover{display:grid;place-items:center;padding:52px 30px;text-align:center;transition:opacity .65s ease,transform .85s cubic-bezier(.2,.75,.25,1),filter .65s ease}
+    .cover-inner{width:min(100%,390px);display:flex;flex-direction:column;align-items:center}
+    .eyebrow{font:500 10px/1.5 Arial,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#c4d5ea}
+    .cover h1{font-size:clamp(30px,8vw,43px);line-height:1.13;font-weight:normal;margin:14px 0 10px;text-shadow:0 5px 22px #03132b}
+    .cover .intro{font-size:15px;line-height:1.8;color:#d1deee;max-width:300px;margin:0 auto 23px}
+    .envelope-wrap{width:min(72vw,270px);height:176px;position:relative;margin:2px auto 28px;perspective:900px;filter:drop-shadow(0 18px 22px rgba(0,0,0,.25))}
+    .letter{position:absolute;left:12%;bottom:12px;width:76%;height:130px;background:linear-gradient(145deg,#f9fbff,#dce7f5);border-radius:5px;z-index:1;transition:transform 1s cubic-bezier(.18,.75,.22,1),opacity .5s;color:#17365d;display:grid;place-items:center}
+    .letter:before{content:"✦";font-size:23px;color:#55769d}
+    .envelope{position:absolute;inset:36px 0 0;background:linear-gradient(145deg,#315b8c,#16365f);border:1px solid rgba(225,238,255,.48);border-radius:5px 5px 12px 12px;z-index:2;overflow:hidden}
+    .envelope:before,.envelope:after{content:"";position:absolute;bottom:0;width:0;height:0;border-style:solid;z-index:3}
+    .envelope:before{left:0;border-width:0 135px 102px 0;border-color:transparent transparent #244a78 transparent}
+    .envelope:after{right:0;border-width:0 0 102px 135px;border-color:transparent transparent #1b3e6b transparent}
+    .flap{position:absolute;left:0;top:0;width:0;height:0;border-left:135px solid transparent;border-right:135px solid transparent;border-top:90px solid #4773a4;transform-origin:top;z-index:4;transition:transform .85s cubic-bezier(.2,.7,.2,1),z-index .01s .42s}
+    .seal{position:absolute;z-index:5;left:50%;top:63px;transform:translateX(-50%);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#eaf2fc;background:linear-gradient(145deg,#7898bc,#355b86);border:1px solid rgba(255,255,255,.65);font-size:15px;box-shadow:0 3px 9px #0a2344;transition:opacity .3s,transform .4s}
+    .open-btn,.map-btn{border:1px solid rgba(230,240,255,.72);border-radius:999px;background:linear-gradient(135deg,#e7eef8,#b9cde3);color:#102d53;padding:14px 27px;min-height:48px;font:600 11px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;box-shadow:0 8px 24px rgba(0,0,0,.18);cursor:pointer;transition:transform .25s,box-shadow .25s}
+    .open-btn:active,.map-btn:active{transform:scale(.96)}
+    .hint{font:10px Arial,sans-serif;letter-spacing:.12em;color:#9fb6d2;margin-top:15px}
+    .cover.opening .letter{transform:translateY(-93px);z-index:5}
+    .cover.opening .flap{transform:rotateX(180deg);z-index:1}
+    .cover.opening .seal{opacity:0;transform:translateX(-50%) scale(.65)}
+    .cover.leaving{opacity:0;transform:scale(1.035);filter:blur(4px);pointer-events:none}
+    .invitation{display:none;min-height:100svh;padding:clamp(24px,5vh,42px) 24px 30px;text-align:center;opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+    .invitation.visible{display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:1;transform:translateY(0)}
+    .invitation .eyebrow{margin-top:4px}
+    .boy{width:min(66vw,260px);height:auto;max-height:38svh;object-fit:contain;margin:5px auto -2px;filter:drop-shadow(0 12px 18px rgba(0,0,0,.22));animation:float 5s ease-in-out infinite;opacity:0;transform:translateY(15px)}
+    .visible .boy{animation:appear .9s .1s ease forwards,float 5s 1s ease-in-out infinite}
+    @keyframes appear{to{opacity:1;transform:translateY(0)}}
+    @keyframes float{0%,100%{translate:0 0}50%{translate:0 -7px}}
+    .invitation h2{font-size:clamp(29px,7.5vw,40px);font-weight:normal;line-height:1.1;margin:2px 0 9px;animation:fadeup .8s .25s both}
+    .subtitle{font-size:14px;color:#d0deef;line-height:1.75;max-width:320px;margin:0 auto 17px;animation:fadeup .8s .4s both}
+    .rule{width:66px;height:1px;background:linear-gradient(90deg,transparent,#d7e5f5,transparent);margin:4px auto 17px}
+    .event-details{display:grid;gap:8px;width:min(100%,330px);padding:15px 18px;border:1px solid rgba(220,232,247,.22);border-radius:15px;background:rgba(4,19,43,.20);backdrop-filter:blur(5px);animation:fadeup .8s .5s both}
+    .detail-label{font:9px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#a9c0dc;margin-bottom:3px}
+    .detail-value{font-size:16px;line-height:1.4;color:#f3f7fd}
+    .countdown-wrap{margin:18px 0 17px;animation:fadeup .8s .65s both}
+    .countdown-title{font:9px Arial,sans-serif;letter-spacing:.23em;text-transform:uppercase;color:#b7cbe2;margin-bottom:9px}
+    .countdown{display:flex;gap:9px;justify-content:center}
+    .timebox{width:61px;padding:8px 3px 7px;border:1px solid rgba(220,232,247,.2);border-radius:10px;background:rgba(4,19,43,.2)}
+    .timebox strong{display:block;font:25px/1.1 Georgia,serif;font-weight:normal;font-variant-numeric:tabular-nums}
+    .timebox span{display:block;font:8px Arial,sans-serif;letter-spacing:.12em;color:#a9c0dc;margin-top:5px}
+    .map-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;animation:fadeup .8s .75s both}
+    .map-btn svg{width:15px;height:15px}
+    .closing{font-size:12px;line-height:1.7;color:#afc4df;margin:18px auto 0;animation:fadeup .8s .85s both}
+    @keyframes fadeup{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+    @media(min-width:700px){.screen{max-width:520px;margin:0 auto}.invitation{padding-top:50px}.boy{max-height:36svh}}
+    @media(max-height:720px){.invitation{padding-top:20px;padding-bottom:22px}.boy{width:min(53vw,205px);max-height:30svh}.subtitle{margin-bottom:10px}.event-details{padding:11px 15px;gap:5px}.countdown-wrap{margin:12px 0}.closing{margin-top:12px}}
+    @media(max-width:380px){.cover{padding-left:22px;padding-right:22px}.invitation{padding-left:19px;padding-right:19px}.boy{width:min(58vw,205px)}.timebox{width:56px}.countdown{gap:6px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
   </style>
 </head>
 <body>
-<main class="site">
-  <section class="intro" aria-labelledby="childName">
-    <div class="pattern" aria-hidden="true"></div><div class="arch" aria-hidden="true"></div><div class="glow" aria-hidden="true"></div>
-    <span class="floating-star star-a" aria-hidden="true">✦</span><span class="floating-star star-b" aria-hidden="true">✧</span>
-    <span class="floating-star star-c" aria-hidden="true">✧</span><span class="floating-star star-d" aria-hidden="true">✦</span>
-    <div class="intro-content">
-      <p class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
-      <p class="intro-copy">Maha suci Allah yang telah menciptakan makhluk-Nya dalam bentuk sebaik-baiknya, semoga ridho-Mu tercurah mengiringi Tasyakuran Khitanan putra kami:</p>
-      <p class="script">Tasyakuran Khitan</p>
-      <h1 class="child-name" id="childName">Muhammad Reval Maulana</h1>
-      <p class="parent-line">Putra pertama dari<br><strong>Bapak Noval Maulana &amp; Ibu Reyna Dewi</strong></p>
-      <div class="lantern-row" aria-hidden="true">
-        <svg class="lantern" viewBox="0 0 70 120"><path d="M35 2v9m-10 0q10-13 20 0" fill="none" stroke="#b18b4b" stroke-width="3"/><path d="M19 25h32l5 12v55l-7 12H21l-7-12V37z" fill="#477d9c" stroke="#244965" stroke-width="3"/><path d="M21 39h28v49H21z" fill="#d7e8e7"/><path d="M35 48q-17 18 0 31 17-13 0-31z" fill="#f4b94e" stroke="#fff0ae" stroke-width="2"/><path d="M16 36h38M14 93h42M25 20h20" stroke="#d7b66e" stroke-width="3"/><path d="M25 102l10 8 10-8" fill="#315b78"/></svg>
-        <svg class="lantern" viewBox="0 0 70 120"><path d="M35 2v9m-10 0q10-13 20 0" fill="none" stroke="#b18b4b" stroke-width="3"/><path d="M19 25h32l5 12v55l-7 12H21l-7-12V37z" fill="#477d9c" stroke="#244965" stroke-width="3"/><path d="M21 39h28v49H21z" fill="#d7e8e7"/><path d="M35 48q-17 18 0 31 17-13 0-31z" fill="#f4b94e" stroke="#fff0ae" stroke-width="2"/><path d="M16 36h38M14 93h42M25 20h20" stroke="#d7b66e" stroke-width="3"/><path d="M25 102l10 8 10-8" fill="#315b78"/></svg>
+  <main class="screen">
+    <div class="ornament one"></div><div class="ornament two"></div>
+    <span class="sparkle s1">✧</span><span class="sparkle s2">✦</span><span class="sparkle s3">✧</span><span class="sparkle s4">✦</span>
+    <section class="cover" id="cover" aria-label="Halaman pembuka undangan">
+      <div class="cover-inner">
+        <div class="eyebrow">Undangan Khitanan</div>
+        <h1>Muhammad<br>Reval Maulana</h1>
+        <p class="intro">Dengan penuh rasa syukur, kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu.</p>
+        <div class="envelope-wrap" aria-hidden="true">
+          <div class="letter"></div><div class="envelope"></div><div class="flap"></div><div class="seal">✦</div>
+        </div>
+        <button class="open-btn" id="openBtn" type="button">Buka Undangan <span aria-hidden="true">&nbsp;→</span></button>
+        <div class="hint">Ketuk untuk membuka</div>
       </div>
-      <div class="boy" aria-label="Ilustrasi anak laki-laki muslim memakai peci dan baju koko biru">
-        <svg viewBox="0 0 230 260" role="img">
-          <ellipse cx="114" cy="249" rx="72" ry="8" fill="#d6d7c9"/>
-          <path d="M78 194h73l9 54H69z" fill="#eee9dc"/>
-          <path d="M79 125q-28 8-40 76l19 8 34-54M151 125q28 8 40 76l-19 8-34-54" fill="#a4d2dc"/>
-          <path d="M77 119q37-18 75 0l11 91q-49 22-98 0z" fill="#a9d5df"/>
-          <path d="M78 65q0-37 37-42 39 5 39 42l-5 49q-7 28-34 30-27-2-34-30z" fill="#f5b18d"/>
-          <path d="M76 83q-10-45 22-57 38-18 59 17 8 14 1 44l-8-18q-26 2-43-19-12 20-31 23z" fill="#49302e"/>
-          <path d="M78 39q36-36 73 0l-2-18q-34-27-68 0z" fill="#f7f1e6"/>
-          <path d="M94 100q7-6 14 0m18 0q7-6 14 0" fill="none" stroke="#633e38" stroke-width="3" stroke-linecap="round"/>
-          <ellipse cx="93" cy="111" rx="8" ry="4" fill="#ed8e86"/><ellipse cx="145" cy="111" rx="8" ry="4" fill="#ed8e86"/>
-          <path d="M104 119q11 15 24 0-2 19-13 19-10-1-11-19z" fill="#fff"/><path d="M105 121q12 6 22 0" fill="none" stroke="#a24e4d" stroke-width="2"/>
-          <path d="M111 144v17l8 0v-17" fill="#efa27e"/>
-          <path d="M81 131q34 18 67 0l7 79q-42 17-82 0z" fill="#a9d5df"/>
-          <path d="M105 148l10 10 10-10m-10 10v27" fill="none" stroke="#6e9ba7" stroke-width="2"/>
-          <circle cx="115" cy="187" r="2.5" fill="#6e9ba7"/><circle cx="115" cy="197" r="2.5" fill="#6e9ba7"/>
-          <path d="M47 194q-10 12-7 24 5 8 12-1l7-14M182 194q11 12 8 24-5 8-12-1l-7-14" fill="#f5b18d"/>
-        </svg>
+    </section>
+    <section class="invitation" id="invitation" aria-label="Isi undangan">
+      <div class="eyebrow">Bismillahirrahmanirrahim</div>
+      <img class="boy" src="assets/ilustrasi-reval.webp" alt="Ilustrasi anak laki-laki mengenakan busana muslim berwarna putih dan biru">
+      <h2>Muhammad Reval Maulana</h2>
+      <p class="subtitle">Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan acara khitanan putra kami. Merupakan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir.</p>
+      <div class="rule"></div>
+      <div class="event-details">
+        <div><div class="detail-label">Hari &amp; Tanggal</div><div class="detail-value">Minggu, 27 Desember 2026</div></div>
+        <div><div class="detail-label">Waktu</div><div class="detail-value">10.00 WIB – selesai</div></div>
+        <div><div class="detail-label">Tempat</div><div class="detail-value">Sesuai lokasi pada Google Maps</div></div>
       </div>
-      <p class="dua">Ya Allah muliakanlah anak kami, panjangkanlah umurnya, terangilah hatinya, teguhkanlah imannya, lapangkanlah rezekinya, dekatkanlah pada kebaikan dan jauhkanlah dari keburukan.</p>
-      <p class="open-prompt">Dengan penuh rasa syukur, kami mengundang Anda</p>
-      <button class="open-btn" id="openInvitation" type="button"><span class="envelope-icon" aria-hidden="true">✉</span> Buka Undangan</button>
-    </div>
-    <svg class="edge-flower left" viewBox="0 0 125 230" aria-hidden="true"><g fill="none" stroke="#4c9db2" stroke-width="4"><path d="M0 220Q45 170 22 125T70 40M5 190Q50 175 80 130M15 215Q65 205 100 170"/></g><g fill="#f5d16e" stroke="#fff7d5" stroke-width="2"><path d="M24 124q-22-20-10-30 17-5 18 20 12-24 23-12 5 18-19 24 22 7 13 20-17 8-25-16-4 26-19 18-8-15 19-24z"/><path d="M75 62q-17-16-8-25 13-4 15 16 9-18 18-9 4 14-15 18 17 5 10 15-13 6-19-12-3 20-15 14-6-11 14-17z"/></g></svg>
-    <svg class="edge-flower right" viewBox="0 0 125 230" aria-hidden="true"><g fill="none" stroke="#4c9db2" stroke-width="4"><path d="M0 220Q45 170 22 125T70 40M5 190Q50 175 80 130M15 215Q65 205 100 170"/></g><g fill="#f5d16e" stroke="#fff7d5" stroke-width="2"><path d="M24 124q-22-20-10-30 17-5 18 20 12-24 23-12 5 18-19 24 22 7 13 20-17 8-25-16-4 26-19 18-8-15 19-24z"/><path d="M75 62q-17-16-8-25 13-4 15 16 9-18 18-9 4 14-15 18 17 5 10 15-13 6-19-12-3 20-15 14-6-11 14-17z"/></g></svg>
-  </section>
-
-  <section class="event-section" id="eventSection" aria-hidden="true">
-    <div class="paper">
-      <p class="section-script reveal">Dengan memohon rahmat &amp; ridho Allah SWT</p>
-      <p class="event-intro reveal delay-1">Kami bermaksud menyelenggarakan Tasyakuran Khitanan putra kami yang Insya Allah akan kami laksanakan pada:</p>
-      <div class="gold-rule"></div>
-      <p class="section-label reveal">ACARA</p>
-      <p class="event-date reveal delay-1">Minggu, 27 Desember 2026</p>
-      <p class="event-time reveal delay-2">Jam: 10.00 WIB – Selesai</p>
-      <div class="gold-rule"></div>
-      <p class="section-label reveal">TEMPAT ACARA</p>
-      <p class="venue reveal delay-1">Wisma Ciliwung Bukit Duri Tanjakan</p>
-      <p class="location-note reveal delay-2">Kami sangat berbahagia apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
-      <div class="button-row reveal">
-        <button class="address-btn" id="showAddress" type="button">📍 Lihat Alamat</button>
-        <a class="map-btn" href="https://share.google/2YxfaNVEuOLby7lIo" target="_blank" rel="noopener noreferrer">🗺️ Buka Google Maps</a>
+      <div class="countdown-wrap">
+        <div class="countdown-title">Menuju Hari Bahagia</div>
+        <div class="countdown" aria-live="off">
+          <div class="timebox"><strong id="days">00</strong><span>HARI</span></div>
+          <div class="timebox"><strong id="hours">00</strong><span>JAM</span></div>
+          <div class="timebox"><strong id="minutes">00</strong><span>MENIT</span></div>
+          <div class="timebox"><strong id="seconds">00</strong><span>DETIK</span></div>
+        </div>
       </div>
-      <p class="address-detail" id="addressDetail">Wisma Ciliwung Bukit Duri Tanjakan</p>
-      <div class="gold-rule"></div>
-      <p class="closing reveal">Semoga setelah berkhitan, putra kami menjadi anak yang sholeh berbakti kepada orang tua, agama, bangsa dan negara. Aamiin ya robbal alamin.<br><br>Wassalamualaikum Warahmatullahi Wabarakatuh.</p>
-      <p class="family reveal delay-1">Hormat Kami,<br>Bapak Noval Maulana &amp; Ibu Reyna Dewi</p>
-    </div>
-  </section>
-  <footer class="footer" id="footer" hidden>Terima kasih atas doa dan kehadiran Bapak/Ibu/Saudara/i.<br><strong>Keluarga Muhammad Reval Maulana</strong></footer>
-</main>
-
-<!-- Letakkan file audio berizin bernama assets/sholawat-anak.mp3 agar kontrol musik aktif. -->
-<audio id="backgroundMusic" preload="none" loop>
-  <source src="assets/sholawat-anak.mp3" type="audio/mpeg">
-</audio>
-<div class="music-control" id="musicControl">
-  <button class="music-btn" id="musicToggle" type="button" aria-label="Putar musik" title="Musik">♫</button>
-</div>
-
-<script>
-(() => {
-  "use strict";
-  const openButton = document.getElementById("openInvitation");
-  const eventSection = document.getElementById("eventSection");
-  const footer = document.getElementById("footer");
-  const addressButton = document.getElementById("showAddress");
-  const addressDetail = document.getElementById("addressDetail");
-  const audio = document.getElementById("backgroundMusic");
-  const musicControl = document.getElementById("musicControl");
-  const musicToggle = document.getElementById("musicToggle");
-  let opened = false;
-
-  openButton.addEventListener("click", () => {
-    if (opened) return;
-    opened = true;
-    openButton.disabled = true;
-    openButton.innerHTML = '<span aria-hidden="true">✉</span> Membuka Undangan…';
-    eventSection.classList.add("open");
-    eventSection.setAttribute("aria-hidden", "false");
-    footer.hidden = false;
-    window.setTimeout(() => {
-      eventSection.scrollIntoView({behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start"});
-      openButton.innerHTML = '<span aria-hidden="true">✓</span> Undangan Terbuka';
-      openButton.disabled = false;
-    }, 700);
-    // Audio baru dicoba setelah interaksi pengguna, sesuai kebijakan autoplay browser.
-    audio.play().then(() => {
-      musicControl.classList.add("visible");
-      musicToggle.textContent = "Ⅱ";
-      musicToggle.setAttribute("aria-label", "Jeda musik");
-    }).catch(() => {
-      // Jika file belum ditambahkan atau browser menolak autoplay, undangan tetap berfungsi.
-      if (audio.querySelector("source")) {
-        audio.addEventListener("canplay", () => musicControl.classList.add("visible"), {once:true});
+      <a class="map-btn" href="https://share.google/2YxfaNVEuOLby7lIo" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        Lihat Lokasi
+      </a>
+      <p class="closing">Merupakan suatu kehormatan dan kebahagiaan bagi kami atas kehadiran serta doa restunya.<br>Terima kasih.</p>
+    </section>
+  </main>
+  <script>
+    (()=>{
+      const cover=document.getElementById('cover');
+      const invitation=document.getElementById('invitation');
+      const button=document.getElementById('openBtn');
+      let opened=false;
+      button.addEventListener('click',()=>{
+        if(opened)return; opened=true; button.disabled=true;
+        cover.classList.add('opening');
+        window.setTimeout(()=>cover.classList.add('leaving'),720);
+        window.setTimeout(()=>{
+          cover.style.display='none';
+          invitation.style.display='flex';
+          requestAnimationFrame(()=>requestAnimationFrame(()=>invitation.classList.add('visible')));
+        },1280);
+      });
+      const target=new Date('2026-12-27T10:00:00+07:00').getTime();
+      const pad=n=>String(n).padStart(2,'0');
+      function updateCountdown(){
+        let diff=Math.max(0,target-Date.now());
+        const d=Math.floor(diff/86400000); diff%=86400000;
+        const h=Math.floor(diff/3600000); diff%=3600000;
+        const m=Math.floor(diff/60000); const s=Math.floor((diff%60000)/1000);
+        document.getElementById('days').textContent=pad(d);
+        document.getElementById('hours').textContent=pad(h);
+        document.getElementById('minutes').textContent=pad(m);
+        document.getElementById('seconds').textContent=pad(s);
       }
-    });
-  });
-
-  addressButton.addEventListener("click", () => {
-    const expanded = addressDetail.classList.toggle("show");
-    addressButton.setAttribute("aria-expanded", String(expanded));
-    addressButton.textContent = expanded ? "Tutup Alamat" : "📍 Lihat Alamat";
-  });
-
-  audio.addEventListener("play", () => {
-    musicControl.classList.add("visible");
-    musicToggle.textContent = "Ⅱ";
-    musicToggle.setAttribute("aria-label", "Jeda musik");
-  });
-  audio.addEventListener("pause", () => {
-    musicToggle.textContent = "♫";
-    musicToggle.setAttribute("aria-label", "Putar musik");
-  });
-  musicToggle.addEventListener("click", () => {
-    if (audio.paused) {
-      audio.play().catch(() => {
-        musicToggle.setAttribute("aria-label", "File musik belum tersedia");
-      });
-    } else {
-      audio.pause();
-    }
-  });
-
-  if ("IntersectionObserver" in window) {
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-          observer.unobserve(entry.target);
-        }
-      });
-    }, {threshold: 0.12});
-    document.querySelectorAll(".event-section .reveal").forEach(el => observer.observe(el));
-  } else {
-    document.querySelectorAll(".reveal").forEach(el => el.classList.add("visible"));
-  }
-})();
-</script>
+      updateCountdown(); window.setInterval(updateCountdown,1000);
+    })();
+  </script>
 </body>
 </html>
