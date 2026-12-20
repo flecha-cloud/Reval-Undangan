@@ -13,29 +13,29 @@
     html{scroll-behavior:smooth;background:var(--paper)}
     body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;-webkit-font-smoothing:antialiased}
     button,a{-webkit-tap-highlight-color:transparent}
-    .screen{position:relative;min-height:100svh;overflow:hidden;background:radial-gradient(ellipse at 50% 35%,#fffdf9 0%,var(--paper) 62%,#e8dfd4 100%);isolation:isolate}
-    .ambient{position:absolute;z-index:0;pointer-events:none;width:42vw;height:42vw;max-width:360px;max-height:360px;min-width:190px;min-height:190px;border-radius:50%;filter:blur(48px);opacity:.27;will-change:transform;}
-    .ambient.one{top:7%;left:-19%;background:radial-gradient(circle,rgba(215,197,164,.72),rgba(215,197,164,0) 70%);animation:ambientFloat 17s ease-in-out infinite alternate}
-    .ambient.two{right:-20%;bottom:5%;background:radial-gradient(circle,rgba(160,174,190,.45),rgba(160,174,190,0) 70%);animation:ambientFloat 21s ease-in-out -5s infinite alternate-reverse}
-    .screen:before,.screen:after{content:"";position:absolute;pointer-events:none;width:180px;height:180px;border:1px solid rgba(183,154,106,.25);border-radius:50%;filter:blur(.1px)}
+    .screen{position:relative;min-height:100svh;overflow:hidden;background:radial-gradient(ellipse at 18% 18%,rgba(215,197,164,.24),transparent 34%),radial-gradient(ellipse at 88% 82%,rgba(160,174,190,.18),transparent 32%),linear-gradient(145deg,#fffdf9 0%,var(--paper) 58%,#e8dfd4 100%);isolation:isolate}
+    /* Decorative ambient layers are static gradients: no blur filters or continuous GPU animation. */
+    .ambient{display:none}
+    .screen:before,.screen:after{content:"";position:absolute;pointer-events:none;width:180px;height:180px;border:1px solid rgba(183,154,106,.25);border-radius:50%}
     .screen:before{top:-115px;left:-105px}.screen:after{right:-125px;bottom:-125px}
-    .ornament{position:absolute;inset:18px;border:1px solid rgba(183,154,106,.36);pointer-events:none;z-index:1;animation:ornamentGlow 7s ease-in-out infinite alternate}
+    .ornament{position:absolute;inset:18px;border:1px solid rgba(183,154,106,.36);pointer-events:none;z-index:1}
     .ornament:before,.ornament:after{content:"✦";position:absolute;color:var(--gold);font-size:13px;background:var(--paper);padding:3px 7px}
     .ornament:before{top:-10px;left:50%;transform:translateX(-50%)}.ornament:after{bottom:-10px;left:50%;transform:translateX(-50%)}
-    .cover{position:relative;z-index:3;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:48px 28px 42px;transition:transform 1.05s cubic-bezier(.77,0,.18,1),opacity .72s ease;transform-origin:top center;will-change:transform}
+    .cover{position:relative;z-index:3;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:48px 28px 42px;transition:transform .72s cubic-bezier(.2,.7,.2,1),opacity .55s ease;transform-origin:top center}
     .cover-inner{width:min(100%,470px);display:flex;flex-direction:column;align-items:center}
     .bismillah{font-size:clamp(19px,5vw,25px);letter-spacing:.02em;color:#8f754d;margin:0 0 15px;animation:rise .9s both}
     .intro{font-family:Arial,sans-serif;font-size:11px;line-height:1.8;letter-spacing:.19em;text-transform:uppercase;color:var(--muted);margin:0 0 12px;animation:rise .9s .12s both}
-    .photo-wrap{width:min(76vw,300px);height:min(43svh,390px);min-height:230px;position:relative;margin:0 auto 17px;animation:photoIn 1.15s .18s both}
-    .photo-wrap:after{content:"";position:absolute;inset:9px;border:1px solid rgba(183,154,106,.48);pointer-events:none}
-    .photo{width:100%;height:100%;display:block;object-fit:cover;object-position:center 54%;border-radius:2px;filter:saturate(.9);box-shadow:var(--shadow)}
+    .photo-wrap{width:min(78vw,320px);height:min(46svh,410px);min-height:220px;position:relative;margin:5px auto 19px;padding:8px;background:linear-gradient(145deg,#fffefa,#e8dfd3);border:1px solid rgba(183,154,106,.78);box-shadow:0 9px 24px rgba(48,43,35,.10);animation:photoIn .65s .08s both}
+    .photo-wrap:before{content:"";position:absolute;inset:3px;border:1px solid rgba(183,154,106,.38);pointer-events:none;z-index:2}
+    .photo-wrap:after{content:"✦";position:absolute;left:50%;bottom:-8px;transform:translateX(-50%);padding:0 8px;background:var(--paper);color:var(--gold);font-size:12px;line-height:16px;pointer-events:none}
+    .photo{width:100%;height:100%;display:block;object-fit:cover;object-position:center 54%;border:0;border-radius:1px}
     .eyebrow{font-family:Arial,sans-serif;font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:#9b8056;margin:0 0 7px;animation:rise .8s .28s both}
     h1{font-size:clamp(28px,7.5vw,39px);font-weight:400;line-height:1.08;margin:0 0 8px;color:#26374c;animation:rise .8s .36s both}
     .subtitle{font-family:Arial,sans-serif;font-size:12px;letter-spacing:.13em;color:var(--muted);margin:0 0 24px;animation:rise .8s .44s both}
     .open-btn,.map-btn{border:0;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:12px;background:var(--ink);color:#fffdf9;padding:15px 25px;min-height:50px;font-family:Arial,sans-serif;font-size:10px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;box-shadow:0 9px 24px rgba(36,52,74,.17);transition:transform .25s ease,box-shadow .25s ease,background .25s ease;animation:rise .8s .52s both}
     .open-btn:active,.map-btn:active{transform:scale(.97)}.open-btn:hover,.map-btn:hover{background:#344a65;box-shadow:0 13px 28px rgba(36,52,74,.22)}
     .arrow{font-size:17px;line-height:0;color:var(--gold2)}
-    .cover.opened{transform:translateY(-105%) rotateX(5deg);opacity:0;pointer-events:none}
+    .cover.opened{transform:translateY(-102%);opacity:0;pointer-events:none}
     .invitation{position:absolute;inset:0;z-index:2;min-height:100svh;overflow-y:auto;opacity:0;visibility:hidden;transform:translateY(24px);transition:opacity .75s .2s ease,transform .85s .2s cubic-bezier(.2,.7,.2,1),visibility 0s 1s}
     .invitation.visible{opacity:1;visibility:visible;transform:translateY(0);transition-delay:.2s, .2s, 0s}
     .invite-content{width:min(100%,620px);margin:0 auto;padding:58px 30px 54px;text-align:center;position:relative}
@@ -58,23 +58,19 @@
     .prayer{max-width:485px;margin:32px auto 0;font-size:14px;line-height:1.9;color:#59616a;font-style:italic}
     .closing{font-family:Arial,sans-serif;font-size:11px;line-height:1.9;color:var(--muted);margin:25px 0 0}
     .closing strong{display:block;color:#34445a;font-family:Georgia,serif;font-size:15px;font-weight:400;margin-top:8px}
-    .reveal{opacity:0;transform:translateY(16px);filter:blur(2px);transition:opacity .78s ease,transform .82s cubic-bezier(.2,.7,.2,1),filter .82s ease;will-change:opacity,transform}
-    .reveal.is-visible{opacity:1;transform:translateY(0);filter:blur(0)}
+    .reveal{opacity:0;transform:translateY(6px);transition:opacity .3s ease,transform .3s ease;will-change:opacity,transform}
+    .reveal.is-visible{opacity:1;transform:translateY(0);will-change:auto}
     .event .section-kicker,.event h2,.event .event-line{display:block}
-    @keyframes ambientFloat{0%{transform:translate3d(0,0,0) scale(.94)}100%{transform:translate3d(12vw,8vh,0) scale(1.12)}}
-    @keyframes ornamentGlow{from{border-color:rgba(183,154,106,.25)}to{border-color:rgba(183,154,106,.58)}}
     @keyframes rise{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
     @keyframes photoIn{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
     @media(min-width:700px){.cover{padding-top:35px}.photo-wrap{height:42svh;width:260px}.invite-content{padding-top:48px}.screen{min-height:100svh}}
     @media(max-height:700px){.cover{padding-top:30px;padding-bottom:28px}.bismillah{margin-bottom:9px}.intro{margin-bottom:7px}.photo-wrap{height:34svh;min-height:175px;margin-bottom:11px}.subtitle{margin-bottom:15px}.open-btn{min-height:46px;padding:12px 22px}}
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important;filter:none!important}}
-    @media(max-width:420px){.ambient{filter:blur(34px);opacity:.2}.invite-content{padding-left:25px;padding-right:25px}}
+    @media(max-width:420px){.invite-content{padding-left:25px;padding-right:25px}}
   </style>
 </head>
 <body>
   <main class="screen" id="home">
-    <div class="ambient one" aria-hidden="true"></div>
-    <div class="ambient two" aria-hidden="true"></div>
     <div class="ornament" aria-hidden="true"></div>
     <section class="cover" id="cover" aria-label="Sampul undangan">
       <div class="cover-inner">
@@ -128,33 +124,31 @@
       let opened = false;
       let revealObserver;
       function observeText(){
-        const items = invitation.querySelectorAll('.reveal');
+        const items = Array.from(invitation.querySelectorAll('.reveal'));
+        items.forEach((item, index) => {
+          item.style.transitionDelay = `${(index % 5) * 65}ms`;
+        });
         if (!('IntersectionObserver' in window)) {
-          items.forEach((item, index) => window.setTimeout(() => item.classList.add('is-visible'), index * 115));
+          items.forEach(item => item.classList.add('is-visible'));
           return;
         }
         revealObserver = new IntersectionObserver((entries, observer) => {
           entries.forEach(entry => {
             if (!entry.isIntersecting) return;
-            const item = entry.target;
-            const siblings = Array.from(item.parentElement.children).filter(el => el.classList && el.classList.contains('reveal') && !el.classList.contains('is-visible'));
-            const position = Math.max(0, siblings.indexOf(item));
-            window.setTimeout(() => item.classList.add('is-visible'), Math.min(position, 4) * 105);
-            observer.unobserve(item);
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
           });
-        }, {root: invitation, threshold: 0.12, rootMargin: '0px 0px -24px 0px'});
+        }, {root: invitation, threshold: 0.04, rootMargin: '0px 0px -8px 0px'});
         items.forEach(item => revealObserver.observe(item));
       }
       button.addEventListener('click', () => {
         if (opened) return;
         opened = true;
-        button.classList.add('pressed');
         cover.classList.add('opened');
         invitation.classList.add('visible');
         invitation.setAttribute('aria-hidden', 'false');
         observeText();
-        window.setTimeout(() => { cover.hidden = true; }, 1250);
-        window.setTimeout(() => invitation.scrollTo({top: 0, behavior: 'smooth'}), 250);
+        window.setTimeout(() => { cover.hidden = true; }, 1050);
       }, {once:true});
 
       const target = new Date('2026-12-27T10:00:00+07:00').getTime();
@@ -180,7 +174,7 @@
         [fields.days,fields.hours,fields.minutes,fields.seconds].forEach((el,i)=>el.textContent=String(values[i]).padStart(2,'0'));
       }
       updateCountdown();
-      window.setInterval(updateCountdown, 1000);
+      window.setInterval(updateCountdown, 60000);
     })();
   </script>
 </body>
