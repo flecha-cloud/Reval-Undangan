@@ -3,147 +3,154 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#071b3c">
-  <meta name="description" content="Undangan Khitanan Muhammad Reval Maulana, 27 Desember 2026.">
-  <title>Khitanan Muhammad Reval Maulana</title>
+  <meta name="theme-color" content="#f3eee7">
+  <meta name="description" content="Undangan Tasyakuran Khitanan Muhammad Reval Maulana, Minggu 27 Desember 2026.">
+  <title>Undangan Khitanan — Muhammad Reval Maulana</title>
+  <link rel="preload" as="image" href="assets/reval-maulana.webp" fetchpriority="high">
   <style>
-    :root{--navy:#071b3c;--blue:#0c2b59;--blue2:#174477;--silver:#dce8f7;--muted:#afc4df;--gold:#d8c69c}
+    :root{--paper:#f3eee7;--paper2:#e9e0d5;--ink:#24344a;--muted:#69717a;--gold:#b79a6a;--gold2:#d7c5a4;--white:#fffdf9;--shadow:0 22px 70px rgba(48,43,35,.12)}
     *{box-sizing:border-box}
-    html{min-height:100%;background:var(--navy);scroll-behavior:smooth}
-    body{margin:0;min-height:100svh;color:#f5f8ff;font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 20%,#174477 0%,#0c2b59 38%,#071b3c 78%);overflow-x:hidden}
+    html{scroll-behavior:smooth;background:var(--paper)}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;-webkit-font-smoothing:antialiased}
     button,a{-webkit-tap-highlight-color:transparent}
-    .screen{position:relative;min-height:100svh;isolation:isolate;overflow:hidden}
-    .screen:before,.screen:after{content:"";position:absolute;inset:14px;border:1px solid rgba(220,232,247,.16);border-radius:22px;pointer-events:none;z-index:-1}
-    .screen:after{inset:21px;border-color:rgba(220,232,247,.07);border-radius:17px}
-    .ornament{position:absolute;width:210px;height:210px;border:1px solid rgba(220,232,247,.10);border-radius:50%;pointer-events:none}
-    .ornament:before,.ornament:after{content:"";position:absolute;inset:17px;border:1px solid rgba(220,232,247,.08);border-radius:50%}
-    .ornament:after{inset:35px}
-    .ornament.one{top:-125px;left:-105px}.ornament.two{right:-125px;bottom:-130px;width:270px;height:270px}
-    .sparkle{position:absolute;color:rgba(230,239,251,.55);font-size:13px;animation:twinkle 3.8s ease-in-out infinite}
-    .s1{top:17%;left:15%}.s2{top:25%;right:17%;animation-delay:1s}.s3{bottom:18%;left:22%;animation-delay:2s}.s4{bottom:25%;right:14%;animation-delay:.6s}
-    @keyframes twinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:.9;transform:scale(1.2)}}
-    .cover{display:grid;place-items:center;padding:52px 30px;text-align:center;transition:opacity .65s ease,transform .85s cubic-bezier(.2,.75,.25,1),filter .65s ease}
-    .cover-inner{width:min(100%,390px);display:flex;flex-direction:column;align-items:center}
-    .eyebrow{font:500 10px/1.5 Arial,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#c4d5ea}
-    .cover h1{font-size:clamp(30px,8vw,43px);line-height:1.13;font-weight:normal;margin:14px 0 10px;text-shadow:0 5px 22px #03132b}
-    .cover .intro{font-size:15px;line-height:1.8;color:#d1deee;max-width:300px;margin:0 auto 23px}
-    .envelope-wrap{width:min(72vw,270px);height:176px;position:relative;margin:2px auto 28px;perspective:900px;filter:drop-shadow(0 18px 22px rgba(0,0,0,.25))}
-    .letter{position:absolute;left:12%;bottom:12px;width:76%;height:130px;background:linear-gradient(145deg,#f9fbff,#dce7f5);border-radius:5px;z-index:1;transition:transform 1s cubic-bezier(.18,.75,.22,1),opacity .5s;color:#17365d;display:grid;place-items:center}
-    .letter:before{content:"✦";font-size:23px;color:#55769d}
-    .envelope{position:absolute;inset:36px 0 0;background:linear-gradient(145deg,#315b8c,#16365f);border:1px solid rgba(225,238,255,.48);border-radius:5px 5px 12px 12px;z-index:2;overflow:hidden}
-    .envelope:before,.envelope:after{content:"";position:absolute;bottom:0;width:0;height:0;border-style:solid;z-index:3}
-    .envelope:before{left:0;border-width:0 135px 102px 0;border-color:transparent transparent #244a78 transparent}
-    .envelope:after{right:0;border-width:0 0 102px 135px;border-color:transparent transparent #1b3e6b transparent}
-    .flap{position:absolute;left:0;top:0;width:0;height:0;border-left:135px solid transparent;border-right:135px solid transparent;border-top:90px solid #4773a4;transform-origin:top;z-index:4;transition:transform .85s cubic-bezier(.2,.7,.2,1),z-index .01s .42s}
-    .seal{position:absolute;z-index:5;left:50%;top:63px;transform:translateX(-50%);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#eaf2fc;background:linear-gradient(145deg,#7898bc,#355b86);border:1px solid rgba(255,255,255,.65);font-size:15px;box-shadow:0 3px 9px #0a2344;transition:opacity .3s,transform .4s}
-    .open-btn,.map-btn{border:1px solid rgba(230,240,255,.72);border-radius:999px;background:linear-gradient(135deg,#e7eef8,#b9cde3);color:#102d53;padding:14px 27px;min-height:48px;font:600 11px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;box-shadow:0 8px 24px rgba(0,0,0,.18);cursor:pointer;transition:transform .25s,box-shadow .25s}
-    .open-btn:active,.map-btn:active{transform:scale(.96)}
-    .hint{font:10px Arial,sans-serif;letter-spacing:.12em;color:#9fb6d2;margin-top:15px}
-    .cover.opening .letter{transform:translateY(-93px);z-index:5}
-    .cover.opening .flap{transform:rotateX(180deg);z-index:1}
-    .cover.opening .seal{opacity:0;transform:translateX(-50%) scale(.65)}
-    .cover.leaving{opacity:0;transform:scale(1.035);filter:blur(4px);pointer-events:none}
-    .invitation{display:none;min-height:100svh;padding:clamp(24px,5vh,42px) 24px 30px;text-align:center;opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
-    .invitation.visible{display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:1;transform:translateY(0)}
-    .invitation .eyebrow{margin-top:4px}
-    .boy{width:min(66vw,260px);height:auto;max-height:38svh;object-fit:contain;margin:5px auto -2px;filter:drop-shadow(0 12px 18px rgba(0,0,0,.22));animation:float 5s ease-in-out infinite;opacity:0;transform:translateY(15px)}
-    .visible .boy{animation:appear .9s .1s ease forwards,float 5s 1s ease-in-out infinite}
-    @keyframes appear{to{opacity:1;transform:translateY(0)}}
-    @keyframes float{0%,100%{translate:0 0}50%{translate:0 -7px}}
-    .invitation h2{font-size:clamp(29px,7.5vw,40px);font-weight:normal;line-height:1.1;margin:2px 0 9px;animation:fadeup .8s .25s both}
-    .subtitle{font-size:14px;color:#d0deef;line-height:1.75;max-width:320px;margin:0 auto 17px;animation:fadeup .8s .4s both}
-    .rule{width:66px;height:1px;background:linear-gradient(90deg,transparent,#d7e5f5,transparent);margin:4px auto 17px}
-    .event-details{display:grid;gap:8px;width:min(100%,330px);padding:15px 18px;border:1px solid rgba(220,232,247,.22);border-radius:15px;background:rgba(4,19,43,.20);backdrop-filter:blur(5px);animation:fadeup .8s .5s both}
-    .detail-label{font:9px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#a9c0dc;margin-bottom:3px}
-    .detail-value{font-size:16px;line-height:1.4;color:#f3f7fd}
-    .countdown-wrap{margin:18px 0 17px;animation:fadeup .8s .65s both}
-    .countdown-title{font:9px Arial,sans-serif;letter-spacing:.23em;text-transform:uppercase;color:#b7cbe2;margin-bottom:9px}
-    .countdown{display:flex;gap:9px;justify-content:center}
-    .timebox{width:61px;padding:8px 3px 7px;border:1px solid rgba(220,232,247,.2);border-radius:10px;background:rgba(4,19,43,.2)}
-    .timebox strong{display:block;font:25px/1.1 Georgia,serif;font-weight:normal;font-variant-numeric:tabular-nums}
-    .timebox span{display:block;font:8px Arial,sans-serif;letter-spacing:.12em;color:#a9c0dc;margin-top:5px}
-    .map-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;animation:fadeup .8s .75s both}
-    .map-btn svg{width:15px;height:15px}
-    .closing{font-size:12px;line-height:1.7;color:#afc4df;margin:18px auto 0;animation:fadeup .8s .85s both}
-    @keyframes fadeup{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
-    @media(min-width:700px){.screen{max-width:520px;margin:0 auto}.invitation{padding-top:50px}.boy{max-height:36svh}}
-    @media(max-height:720px){.invitation{padding-top:20px;padding-bottom:22px}.boy{width:min(53vw,205px);max-height:30svh}.subtitle{margin-bottom:10px}.event-details{padding:11px 15px;gap:5px}.countdown-wrap{margin:12px 0}.closing{margin-top:12px}}
-    @media(max-width:380px){.cover{padding-left:22px;padding-right:22px}.invitation{padding-left:19px;padding-right:19px}.boy{width:min(58vw,205px)}.timebox{width:56px}.countdown{gap:6px}}
+    .screen{position:relative;min-height:100svh;overflow:hidden;background:radial-gradient(ellipse at 50% 35%,#fffdf9 0%,var(--paper) 62%,#e8dfd4 100%)}
+    .screen:before,.screen:after{content:"";position:absolute;pointer-events:none;width:180px;height:180px;border:1px solid rgba(183,154,106,.25);border-radius:50%;filter:blur(.1px)}
+    .screen:before{top:-115px;left:-105px}.screen:after{right:-125px;bottom:-125px}
+    .ornament{position:absolute;inset:18px;border:1px solid rgba(183,154,106,.36);pointer-events:none;z-index:1}
+    .ornament:before,.ornament:after{content:"✦";position:absolute;color:var(--gold);font-size:13px;background:var(--paper);padding:3px 7px}
+    .ornament:before{top:-10px;left:50%;transform:translateX(-50%)}.ornament:after{bottom:-10px;left:50%;transform:translateX(-50%)}
+    .cover{position:relative;z-index:3;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:48px 28px 42px;transition:transform 1.05s cubic-bezier(.77,0,.18,1),opacity .72s ease;transform-origin:top center;will-change:transform}
+    .cover-inner{width:min(100%,470px);display:flex;flex-direction:column;align-items:center}
+    .bismillah{font-size:clamp(19px,5vw,25px);letter-spacing:.02em;color:#8f754d;margin:0 0 15px;animation:rise .9s both}
+    .intro{font-family:Arial,sans-serif;font-size:11px;line-height:1.8;letter-spacing:.19em;text-transform:uppercase;color:var(--muted);margin:0 0 12px;animation:rise .9s .12s both}
+    .photo-wrap{width:min(76vw,300px);height:min(43svh,390px);min-height:230px;position:relative;margin:0 auto 17px;animation:photoIn 1.15s .18s both}
+    .photo-wrap:after{content:"";position:absolute;inset:9px;border:1px solid rgba(183,154,106,.48);pointer-events:none}
+    .photo{width:100%;height:100%;display:block;object-fit:cover;object-position:center 54%;border-radius:2px;filter:saturate(.9);box-shadow:var(--shadow)}
+    .eyebrow{font-family:Arial,sans-serif;font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:#9b8056;margin:0 0 7px;animation:rise .8s .28s both}
+    h1{font-size:clamp(28px,7.5vw,39px);font-weight:400;line-height:1.08;margin:0 0 8px;color:#26374c;animation:rise .8s .36s both}
+    .subtitle{font-family:Arial,sans-serif;font-size:12px;letter-spacing:.13em;color:var(--muted);margin:0 0 24px;animation:rise .8s .44s both}
+    .open-btn,.map-btn{border:0;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:12px;background:var(--ink);color:#fffdf9;padding:15px 25px;min-height:50px;font-family:Arial,sans-serif;font-size:10px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;box-shadow:0 9px 24px rgba(36,52,74,.17);transition:transform .25s ease,box-shadow .25s ease,background .25s ease;animation:rise .8s .52s both}
+    .open-btn:active,.map-btn:active{transform:scale(.97)}.open-btn:hover,.map-btn:hover{background:#344a65;box-shadow:0 13px 28px rgba(36,52,74,.22)}
+    .arrow{font-size:17px;line-height:0;color:var(--gold2)}
+    .cover.opened{transform:translateY(-105%) rotateX(5deg);opacity:0;pointer-events:none}
+    .invitation{position:absolute;inset:0;z-index:2;min-height:100svh;overflow-y:auto;opacity:0;visibility:hidden;transform:translateY(24px);transition:opacity .75s .2s ease,transform .85s .2s cubic-bezier(.2,.7,.2,1),visibility 0s 1s}
+    .invitation.visible{opacity:1;visibility:visible;transform:translateY(0);transition-delay:.2s, .2s, 0s}
+    .invite-content{width:min(100%,620px);margin:0 auto;padding:58px 30px 54px;text-align:center;position:relative}
+    .small-bismillah{font-size:21px;color:#987d52;margin:0 0 18px}
+    .rule{width:56px;height:1px;background:var(--gold);margin:18px auto 22px;position:relative}.rule:after{content:"✦";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--paper);padding:0 8px;color:var(--gold);font-size:11px}
+    .section-kicker{font-family:Arial,sans-serif;text-transform:uppercase;letter-spacing:.22em;font-size:10px;color:#9b8056;margin:0 0 13px}
+    .copy{font-size:15px;line-height:1.9;color:#4d5660;margin:0 auto;max-width:490px}
+    .name{font-size:clamp(29px,7vw,40px);line-height:1.15;font-weight:400;color:#26374c;margin:20px 0 10px}
+    .parents{font-family:Arial,sans-serif;font-size:12px;line-height:1.8;color:var(--muted);margin:0}
+    .event{margin:27px auto 0;padding:23px 18px 25px;max-width:440px;border-top:1px solid var(--gold2);border-bottom:1px solid var(--gold2);position:relative}
+    .event:before,.event:after{content:"✧";position:absolute;top:-9px;color:var(--gold);background:var(--paper);padding:0 9px;font-size:15px}.event:before{left:14px}.event:after{right:14px}
+    .event h2{font-size:22px;font-weight:400;margin:0 0 15px;color:#26374c}
+    .event-line{font-family:Arial,sans-serif;font-size:13px;line-height:1.9;color:#4e5863;margin:4px 0}
+    .count-label{font-family:Arial,sans-serif;text-transform:uppercase;letter-spacing:.19em;font-size:9px;color:#9b8056;margin:28px 0 13px}
+    .countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:390px;margin:0 auto}
+    .count-box{padding:12px 4px 10px;background:rgba(255,253,249,.68);border:1px solid rgba(183,154,106,.3)}
+    .count-number{display:block;font-size:clamp(23px,6vw,30px);color:#26374c;font-variant-numeric:tabular-nums}
+    .count-unit{display:block;font:9px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+    .map-wrap{margin:24px 0 0}.map-btn{animation:none;padding:14px 22px}
+    .prayer{max-width:485px;margin:32px auto 0;font-size:14px;line-height:1.9;color:#59616a;font-style:italic}
+    .closing{font-family:Arial,sans-serif;font-size:11px;line-height:1.9;color:var(--muted);margin:25px 0 0}
+    .closing strong{display:block;color:#34445a;font-family:Georgia,serif;font-size:15px;font-weight:400;margin-top:8px}
+    .fade-up{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+    .visible .fade-up{opacity:1;transform:translateY(0)}.visible .fade-up:nth-child(2){transition-delay:.12s}.visible .fade-up:nth-child(3){transition-delay:.2s}.visible .fade-up:nth-child(4){transition-delay:.28s}.visible .fade-up:nth-child(5){transition-delay:.36s}
+    @keyframes rise{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes photoIn{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+    @media(min-width:700px){.cover{padding-top:35px}.photo-wrap{height:42svh;width:260px}.invite-content{padding-top:48px}.screen{min-height:100svh}}
+    @media(max-height:700px){.cover{padding-top:30px;padding-bottom:28px}.bismillah{margin-bottom:9px}.intro{margin-bottom:7px}.photo-wrap{height:34svh;min-height:175px;margin-bottom:11px}.subtitle{margin-bottom:15px}.open-btn{min-height:46px;padding:12px 22px}}
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
   </style>
 </head>
 <body>
-  <main class="screen">
-    <div class="ornament one"></div><div class="ornament two"></div>
-    <span class="sparkle s1">✧</span><span class="sparkle s2">✦</span><span class="sparkle s3">✧</span><span class="sparkle s4">✦</span>
-    <section class="cover" id="cover" aria-label="Halaman pembuka undangan">
+  <main class="screen" id="home">
+    <div class="ornament" aria-hidden="true"></div>
+    <section class="cover" id="cover" aria-label="Sampul undangan">
       <div class="cover-inner">
-        <div class="eyebrow">Undangan Khitanan</div>
-        <h1>Muhammad<br>Reval Maulana</h1>
-        <p class="intro">Dengan penuh rasa syukur, kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu.</p>
-        <div class="envelope-wrap" aria-hidden="true">
-          <div class="letter"></div><div class="envelope"></div><div class="flap"></div><div class="seal">✦</div>
-        </div>
-        <button class="open-btn" id="openBtn" type="button">Buka Undangan <span aria-hidden="true">&nbsp;→</span></button>
-        <div class="hint">Ketuk untuk membuka</div>
+        <p class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+        <p class="intro">Dengan memohon rahmat serta ridho Allah SWT</p>
+        <div class="photo-wrap"><img class="photo" src="assets/reval-maulana.webp" alt="Foto Muhammad Reval Maulana" width="900" height="1212"></div>
+        <p class="eyebrow">Tasyakuran Khitanan</p>
+        <h1>Muhammad Reval Maulana</h1>
+        <p class="subtitle">Putra Pertama dari Bapak Noval Maulana &amp; Ibu Reyna Dewi</p>
+        <button class="open-btn" id="openInvite" type="button">Buka Undangan <span class="arrow" aria-hidden="true">→</span></button>
       </div>
     </section>
-    <section class="invitation" id="invitation" aria-label="Isi undangan">
-      <div class="eyebrow">Bismillahirrahmanirrahim</div>
-      <img class="boy" src="assets/ilustrasi-reval.webp" alt="Ilustrasi anak laki-laki mengenakan busana muslim berwarna putih dan biru">
-      <h2>Muhammad Reval Maulana</h2>
-      <p class="subtitle">Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan acara khitanan putra kami. Merupakan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir.</p>
-      <div class="rule"></div>
-      <div class="event-details">
-        <div><div class="detail-label">Hari &amp; Tanggal</div><div class="detail-value">Minggu, 27 Desember 2026</div></div>
-        <div><div class="detail-label">Waktu</div><div class="detail-value">10.00 WIB – selesai</div></div>
-        <div><div class="detail-label">Tempat</div><div class="detail-value">Sesuai lokasi pada Google Maps</div></div>
-      </div>
-      <div class="countdown-wrap">
-        <div class="countdown-title">Menuju Hari Bahagia</div>
-        <div class="countdown" aria-live="off">
-          <div class="timebox"><strong id="days">00</strong><span>HARI</span></div>
-          <div class="timebox"><strong id="hours">00</strong><span>JAM</span></div>
-          <div class="timebox"><strong id="minutes">00</strong><span>MENIT</span></div>
-          <div class="timebox"><strong id="seconds">00</strong><span>DETIK</span></div>
+
+    <section class="invitation" id="invitation" aria-label="Isi undangan" aria-hidden="true">
+      <div class="invite-content">
+        <p class="small-bismillah fade-up">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+        <p class="section-kicker fade-up">Undangan Tasyakuran Khitanan</p>
+        <div class="rule fade-up"></div>
+        <p class="copy fade-up">Dengan memohon rahmat serta ridho Allah SWT, kami bermaksud menyelenggarakan Tasyakuran Khitanan putra kami yang Insya Allah akan kami laksanakan pada:</p>
+        <h1 class="name fade-up">Muhammad Reval Maulana</h1>
+        <p class="parents fade-up">Putra Pertama dari<br><strong>Bapak Noval Maulana &amp; Ibu Reyna Dewi</strong></p>
+        <div class="event fade-up">
+          <p class="section-kicker">Acara</p>
+          <h2>Minggu, 27 Desember 2026</h2>
+          <p class="event-line">Pukul 10.00 WIB – Selesai</p>
+          <div class="rule"></div>
+          <p class="section-kicker">Tempat Acara</p>
+          <p class="event-line">Wisma Cileuwung Bukit Duri Tanjakan</p>
         </div>
+        <p class="count-label fade-up">Menghitung hari menuju acara</p>
+        <div class="countdown fade-up" role="timer" aria-live="off">
+          <div class="count-box"><span class="count-number" id="days">--</span><span class="count-unit">Hari</span></div>
+          <div class="count-box"><span class="count-number" id="hours">--</span><span class="count-unit">Jam</span></div>
+          <div class="count-box"><span class="count-number" id="minutes">--</span><span class="count-unit">Menit</span></div>
+          <div class="count-box"><span class="count-number" id="seconds">--</span><span class="count-unit">Detik</span></div>
+        </div>
+        <div class="map-wrap fade-up"><a class="map-btn" href="https://share.google/2YxfaNVEuOLby7lIo" target="_blank" rel="noopener noreferrer">Lihat Lokasi <span class="arrow" aria-hidden="true">↗</span></a></div>
+        <p class="prayer fade-up">Ya Allah, muliakanlah anak kami, panjangkanlah umurnya, terangilah hatinya, teguhkanlah imannya, lapangkanlah rezekinya, dekatkanlah pada kebaikan dan jauhkanlah dari keburukan. Semoga setelah berkhitan, putra kami menjadi anak yang sholeh, berbakti kepada orang tua, agama, bangsa dan negara. Aamiin ya robbal alamin.</p>
+        <div class="rule fade-up"></div>
+        <p class="closing fade-up">Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.<br>Atas kehadiran dan doanya, kami ucapkan terima kasih.
+          <strong>Hormat kami,<br>Bapak Noval Maulana &amp; Ibu Reyna Dewi</strong>
+        </p>
       </div>
-      <a class="map-btn" href="https://share.google/2YxfaNVEuOLby7lIo" target="_blank" rel="noopener noreferrer">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
-        Lihat Lokasi
-      </a>
-      <p class="closing">Merupakan suatu kehormatan dan kebahagiaan bagi kami atas kehadiran serta doa restunya.<br>Terima kasih.</p>
     </section>
   </main>
   <script>
-    (()=>{
-      const cover=document.getElementById('cover');
-      const invitation=document.getElementById('invitation');
-      const button=document.getElementById('openBtn');
-      let opened=false;
-      button.addEventListener('click',()=>{
-        if(opened)return; opened=true; button.disabled=true;
-        cover.classList.add('opening');
-        window.setTimeout(()=>cover.classList.add('leaving'),720);
-        window.setTimeout(()=>{
-          cover.style.display='none';
-          invitation.style.display='flex';
-          requestAnimationFrame(()=>requestAnimationFrame(()=>invitation.classList.add('visible')));
-        },1280);
-      });
-      const target=new Date('2026-12-27T10:00:00+07:00').getTime();
-      const pad=n=>String(n).padStart(2,'0');
+    (() => {
+      const cover = document.getElementById('cover');
+      const invitation = document.getElementById('invitation');
+      const button = document.getElementById('openInvite');
+      let opened = false;
+      button.addEventListener('click', () => {
+        if (opened) return;
+        opened = true;
+        cover.classList.add('opened');
+        invitation.classList.add('visible');
+        invitation.setAttribute('aria-hidden', 'false');
+        window.setTimeout(() => { cover.hidden = true; }, 1250);
+        window.setTimeout(() => invitation.scrollTo({top: 0, behavior: 'smooth'}), 250);
+      }, {once:true});
+
+      const target = new Date('2026-12-27T10:00:00+07:00').getTime();
+      const fields = {
+        days: document.getElementById('days'),
+        hours: document.getElementById('hours'),
+        minutes: document.getElementById('minutes'),
+        seconds: document.getElementById('seconds')
+      };
       function updateCountdown(){
-        let diff=Math.max(0,target-Date.now());
-        const d=Math.floor(diff/86400000); diff%=86400000;
-        const h=Math.floor(diff/3600000); diff%=3600000;
-        const m=Math.floor(diff/60000); const s=Math.floor((diff%60000)/1000);
-        document.getElementById('days').textContent=pad(d);
-        document.getElementById('hours').textContent=pad(h);
-        document.getElementById('minutes').textContent=pad(m);
-        document.getElementById('seconds').textContent=pad(s);
+        const remaining = target - Date.now();
+        if (remaining <= 0) {
+          fields.days.textContent = '00'; fields.hours.textContent = '00';
+          fields.minutes.textContent = '00'; fields.seconds.textContent = '00';
+          return;
+        }
+        const values = [
+          Math.floor(remaining / 86400000),
+          Math.floor((remaining % 86400000) / 3600000),
+          Math.floor((remaining % 3600000) / 60000),
+          Math.floor((remaining % 60000) / 1000)
+        ];
+        [fields.days,fields.hours,fields.minutes,fields.seconds].forEach((el,i)=>el.textContent=String(values[i]).padStart(2,'0'));
       }
-      updateCountdown(); window.setInterval(updateCountdown,1000);
+      updateCountdown();
+      window.setInterval(updateCountdown, 1000);
     })();
   </script>
 </body>
