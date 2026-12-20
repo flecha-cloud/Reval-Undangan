@@ -13,10 +13,13 @@
     html{scroll-behavior:smooth;background:var(--paper)}
     body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;-webkit-font-smoothing:antialiased}
     button,a{-webkit-tap-highlight-color:transparent}
-    .screen{position:relative;min-height:100svh;overflow:hidden;background:radial-gradient(ellipse at 50% 35%,#fffdf9 0%,var(--paper) 62%,#e8dfd4 100%)}
+    .screen{position:relative;min-height:100svh;overflow:hidden;background:radial-gradient(ellipse at 50% 35%,#fffdf9 0%,var(--paper) 62%,#e8dfd4 100%);isolation:isolate}
+    .ambient{position:absolute;z-index:0;pointer-events:none;width:42vw;height:42vw;max-width:360px;max-height:360px;min-width:190px;min-height:190px;border-radius:50%;filter:blur(48px);opacity:.27;will-change:transform;}
+    .ambient.one{top:7%;left:-19%;background:radial-gradient(circle,rgba(215,197,164,.72),rgba(215,197,164,0) 70%);animation:ambientFloat 17s ease-in-out infinite alternate}
+    .ambient.two{right:-20%;bottom:5%;background:radial-gradient(circle,rgba(160,174,190,.45),rgba(160,174,190,0) 70%);animation:ambientFloat 21s ease-in-out -5s infinite alternate-reverse}
     .screen:before,.screen:after{content:"";position:absolute;pointer-events:none;width:180px;height:180px;border:1px solid rgba(183,154,106,.25);border-radius:50%;filter:blur(.1px)}
     .screen:before{top:-115px;left:-105px}.screen:after{right:-125px;bottom:-125px}
-    .ornament{position:absolute;inset:18px;border:1px solid rgba(183,154,106,.36);pointer-events:none;z-index:1}
+    .ornament{position:absolute;inset:18px;border:1px solid rgba(183,154,106,.36);pointer-events:none;z-index:1;animation:ornamentGlow 7s ease-in-out infinite alternate}
     .ornament:before,.ornament:after{content:"✦";position:absolute;color:var(--gold);font-size:13px;background:var(--paper);padding:3px 7px}
     .ornament:before{top:-10px;left:50%;transform:translateX(-50%)}.ornament:after{bottom:-10px;left:50%;transform:translateX(-50%)}
     .cover{position:relative;z-index:3;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:48px 28px 42px;transition:transform 1.05s cubic-bezier(.77,0,.18,1),opacity .72s ease;transform-origin:top center;will-change:transform}
@@ -55,17 +58,23 @@
     .prayer{max-width:485px;margin:32px auto 0;font-size:14px;line-height:1.9;color:#59616a;font-style:italic}
     .closing{font-family:Arial,sans-serif;font-size:11px;line-height:1.9;color:var(--muted);margin:25px 0 0}
     .closing strong{display:block;color:#34445a;font-family:Georgia,serif;font-size:15px;font-weight:400;margin-top:8px}
-    .fade-up{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
-    .visible .fade-up{opacity:1;transform:translateY(0)}.visible .fade-up:nth-child(2){transition-delay:.12s}.visible .fade-up:nth-child(3){transition-delay:.2s}.visible .fade-up:nth-child(4){transition-delay:.28s}.visible .fade-up:nth-child(5){transition-delay:.36s}
+    .reveal{opacity:0;transform:translateY(16px);filter:blur(2px);transition:opacity .78s ease,transform .82s cubic-bezier(.2,.7,.2,1),filter .82s ease;will-change:opacity,transform}
+    .reveal.is-visible{opacity:1;transform:translateY(0);filter:blur(0)}
+    .event .section-kicker,.event h2,.event .event-line{display:block}
+    @keyframes ambientFloat{0%{transform:translate3d(0,0,0) scale(.94)}100%{transform:translate3d(12vw,8vh,0) scale(1.12)}}
+    @keyframes ornamentGlow{from{border-color:rgba(183,154,106,.25)}to{border-color:rgba(183,154,106,.58)}}
     @keyframes rise{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
     @keyframes photoIn{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
     @media(min-width:700px){.cover{padding-top:35px}.photo-wrap{height:42svh;width:260px}.invite-content{padding-top:48px}.screen{min-height:100svh}}
     @media(max-height:700px){.cover{padding-top:30px;padding-bottom:28px}.bismillah{margin-bottom:9px}.intro{margin-bottom:7px}.photo-wrap{height:34svh;min-height:175px;margin-bottom:11px}.subtitle{margin-bottom:15px}.open-btn{min-height:46px;padding:12px 22px}}
-    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important;filter:none!important}}
+    @media(max-width:420px){.ambient{filter:blur(34px);opacity:.2}.invite-content{padding-left:25px;padding-right:25px}}
   </style>
 </head>
 <body>
   <main class="screen" id="home">
+    <div class="ambient one" aria-hidden="true"></div>
+    <div class="ambient two" aria-hidden="true"></div>
     <div class="ornament" aria-hidden="true"></div>
     <section class="cover" id="cover" aria-label="Sampul undangan">
       <div class="cover-inner">
@@ -81,31 +90,31 @@
 
     <section class="invitation" id="invitation" aria-label="Isi undangan" aria-hidden="true">
       <div class="invite-content">
-        <p class="small-bismillah fade-up">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
-        <p class="section-kicker fade-up">Undangan Tasyakuran Khitanan</p>
-        <div class="rule fade-up"></div>
-        <p class="copy fade-up">Dengan memohon rahmat serta ridho Allah SWT, kami bermaksud menyelenggarakan Tasyakuran Khitanan putra kami yang Insya Allah akan kami laksanakan pada:</p>
-        <h1 class="name fade-up">Muhammad Reval Maulana</h1>
-        <p class="parents fade-up">Putra Pertama dari<br><strong>Bapak Noval Maulana &amp; Ibu Reyna Dewi</strong></p>
-        <div class="event fade-up">
+        <p class="small-bismillah reveal">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+        <p class="section-kicker reveal">Undangan Tasyakuran Khitanan</p>
+        <div class="rule reveal"></div>
+        <p class="copy reveal">Dengan memohon rahmat serta ridho Allah SWT, kami bermaksud menyelenggarakan Tasyakuran Khitanan putra kami yang Insya Allah akan kami laksanakan pada:</p>
+        <h1 class="name reveal">Muhammad Reval Maulana</h1>
+        <p class="parents reveal">Putra Pertama dari<br><strong>Bapak Noval Maulana &amp; Ibu Reyna Dewi</strong></p>
+        <div class="event reveal">
           <p class="section-kicker">Acara</p>
           <h2>Minggu, 27 Desember 2026</h2>
           <p class="event-line">Pukul 10.00 WIB – Selesai</p>
           <div class="rule"></div>
           <p class="section-kicker">Tempat Acara</p>
-          <p class="event-line">Wisma Ciliwung Bukit Duri Tanjakan</p>
+          <p class="event-line">Wisma Cileuwung Bukit Duri Tanjakan</p>
         </div>
-        <p class="count-label fade-up">Menghitung hari menuju acara</p>
-        <div class="countdown fade-up" role="timer" aria-live="off">
+        <p class="count-label reveal">Menghitung hari menuju acara</p>
+        <div class="countdown reveal" role="timer" aria-live="off">
           <div class="count-box"><span class="count-number" id="days">--</span><span class="count-unit">Hari</span></div>
           <div class="count-box"><span class="count-number" id="hours">--</span><span class="count-unit">Jam</span></div>
           <div class="count-box"><span class="count-number" id="minutes">--</span><span class="count-unit">Menit</span></div>
           <div class="count-box"><span class="count-number" id="seconds">--</span><span class="count-unit">Detik</span></div>
         </div>
-        <div class="map-wrap fade-up"><a class="map-btn" href="https://share.google/2YxfaNVEuOLby7lIo" target="_blank" rel="noopener noreferrer">Lihat Lokasi <span class="arrow" aria-hidden="true">↗</span></a></div>
-        <p class="prayer fade-up">Ya Allah, muliakanlah anak kami, panjangkanlah umurnya, terangilah hatinya, teguhkanlah imannya, lapangkanlah rezekinya, dekatkanlah pada kebaikan dan jauhkanlah dari keburukan. Semoga setelah berkhitan, putra kami menjadi anak yang sholeh, berbakti kepada orang tua, agama, bangsa dan negara. Aamiin ya robbal alamin.</p>
-        <div class="rule fade-up"></div>
-        <p class="closing fade-up">Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.<br>Atas kehadiran dan doanya, kami ucapkan terima kasih.
+        <div class="map-wrap reveal"><a class="map-btn" href="https://share.google/2YxfaNVEuOLby7lIo" target="_blank" rel="noopener noreferrer">Lihat Lokasi <span class="arrow" aria-hidden="true">↗</span></a></div>
+        <p class="prayer reveal">Ya Allah, muliakanlah anak kami, panjangkanlah umurnya, terangilah hatinya, teguhkanlah imannya, lapangkanlah rezekinya, dekatkanlah pada kebaikan dan jauhkanlah dari keburukan. Semoga setelah berkhitan, putra kami menjadi anak yang sholeh, berbakti kepada orang tua, agama, bangsa dan negara. Aamiin ya robbal alamin.</p>
+        <div class="rule reveal"></div>
+        <p class="closing reveal">Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.<br>Atas kehadiran dan doanya, kami ucapkan terima kasih.
           <strong>Hormat kami,<br>Bapak Noval Maulana &amp; Ibu Reyna Dewi</strong>
         </p>
       </div>
@@ -117,12 +126,33 @@
       const invitation = document.getElementById('invitation');
       const button = document.getElementById('openInvite');
       let opened = false;
+      let revealObserver;
+      function observeText(){
+        const items = invitation.querySelectorAll('.reveal');
+        if (!('IntersectionObserver' in window)) {
+          items.forEach((item, index) => window.setTimeout(() => item.classList.add('is-visible'), index * 115));
+          return;
+        }
+        revealObserver = new IntersectionObserver((entries, observer) => {
+          entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            const item = entry.target;
+            const siblings = Array.from(item.parentElement.children).filter(el => el.classList && el.classList.contains('reveal') && !el.classList.contains('is-visible'));
+            const position = Math.max(0, siblings.indexOf(item));
+            window.setTimeout(() => item.classList.add('is-visible'), Math.min(position, 4) * 105);
+            observer.unobserve(item);
+          });
+        }, {root: invitation, threshold: 0.12, rootMargin: '0px 0px -24px 0px'});
+        items.forEach(item => revealObserver.observe(item));
+      }
       button.addEventListener('click', () => {
         if (opened) return;
         opened = true;
+        button.classList.add('pressed');
         cover.classList.add('opened');
         invitation.classList.add('visible');
         invitation.setAttribute('aria-hidden', 'false');
+        observeText();
         window.setTimeout(() => { cover.hidden = true; }, 1250);
         window.setTimeout(() => invitation.scrollTo({top: 0, behavior: 'smooth'}), 250);
       }, {once:true});
